@@ -1,0 +1,15 @@
+# 临时 rosbag 数据
+tmp_bag/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
